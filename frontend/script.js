@@ -4,7 +4,7 @@ const toast=document.getElementById("toast");let toastTimer;
 const authScreen=document.getElementById("authScreen"),clientApp=document.getElementById("clientApp");
 const loginForm=document.getElementById("loginForm"),authError=document.getElementById("authError"),loginSubmit=document.getElementById("loginSubmit");
 const mobileNav=document.getElementById("clientMobileNav");
-const API_BASE="/api/v1";
+const API_BASE=(window.ZONE_API_BASE||"").replace(/\\/$/,"")+"/api/v1";
 document.getElementById("authYear").textContent=new Date().getFullYear();
 function showAuth(message=""){authScreen.hidden=false;clientApp.hidden=true;mobileNav.hidden=true;authError.textContent=message;document.getElementById("loginPassword").value="";document.getElementById("loginEmail").focus()}
 function showClient(){authScreen.hidden=true;clientApp.hidden=false;mobileNav.hidden=false;showView(location.hash.slice(1)||"home",false)}
