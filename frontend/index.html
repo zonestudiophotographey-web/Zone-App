@@ -1,56 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <title>Power Zone Studio | Client Portal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909"><meta name="description" content="ZONE APP — your photography client portal.">
+<title>ZONE APP | Client Portal</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="app-shell">
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Power Zone Studio home"><span class="brand-camera">◎</span><span class="brand-copy"><strong>POWER ZONE</strong><small>STUDIO</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="top-nav" id="topNav">
-      <a class="active" href="#home"><span>⌂</span> Home</a><a href="#gallery"><span>▧</span> My Gallery</a><a href="#payments"><span>▣</span> Payments</a><a href="#support"><span>◉</span> Support</a><a href="#account"><span>♟</span> Account</a><button class="logout" id="logoutBtn"><span>⇥</span> Logout</button>
-    </nav>
-  </header>
-  <main id="home">
-    <section class="hero">
-      <div class="hero-photo" role="img" aria-label="Photography studio portrait session"></div>
-      <div class="hero-content"><p class="script-welcome">Welcome to</p><h1>POWER ZONE STUDIO</h1><h2>Your Memories. Our Priority.</h2><p class="hero-description">Access your photos, make payments, and download<br class="desktop-only"> your delivered work — all in one place.</p><a class="gold-button explore" href="#gallery">Explore Your Gallery <span>➜</span></a></div>
-      <div class="hero-benefits"><div><span class="benefit-icon">▧</span><p>Download<br>Your Photos</p></div><div><span class="benefit-icon">▣</span><p>Make<br>Payments</p></div><div><span class="benefit-icon">♧</span><p>Get Support<br>Anytime</p></div></div>
-    </section>
-    <div class="workspace">
-      <aside class="sidebar">
-        <div class="profile"><div class="avatar">S</div><div><strong>Hello, Sarah!</strong><small>Client ID: PZS2026117</small></div></div>
-        <nav class="side-nav" aria-label="Client navigation"><a class="selected" href="#dashboard"><span>⌂</span> Dashboard</a><a href="#gallery"><span>▧</span> My Gallery</a><a href="#payments"><span>▣</span> Make Payment</a><a href="#orders"><span>🛒</span> My Orders</a><a href="#support"><span>♧</span> Support</a><a href="#account"><span>⚙</span> Settings</a></nav>
-        <div class="thank-you"><span>♛</span><strong>Thank you for choosing<br>Power Zone Studio!</strong><em>Together, we create timeless<br>memories.</em></div>
-      </aside>
-      <section class="dashboard" id="dashboard">
-        <div class="stats-grid">
-          <article class="stat-card"><span class="stat-icon">▧</span><div><small>Your Gallery<br>Ready</small><strong>250 Photos</strong></div></article>
-          <article class="stat-card"><span class="stat-icon">⇩</span><div><small>Downloads<br>Available</small><strong>250 Files</strong></div></article>
-          <article class="stat-card"><span class="stat-icon">▣</span><div><small>Total Payments</small><strong>$120.00</strong></div></article>
-          <article class="stat-card"><span class="stat-icon">🛒</span><div><small>Orders</small><strong>1 Package</strong></div></article>
-        </div>
-        <div class="content-grid">
-          <section class="panel gallery-panel" id="gallery"><div class="panel-heading"><h3><span>▧</span> Your Delivered Photos</h3><button class="gold-button download-all" id="downloadAll">Download All <span>⇩</span></button></div>
-            <div class="photo-grid"><figure class="photo-card photo-one"><div class="photo-placeholder">PORTRAIT 01</div><button class="download-photo" aria-label="Download portrait 1" data-photo="Portrait-01.jpg">⇩</button></figure><figure class="photo-card photo-two"><div class="photo-placeholder">PORTRAIT 02</div><button class="download-photo" aria-label="Download portrait 2" data-photo="Portrait-02.jpg">⇩</button></figure><figure class="photo-card photo-three"><div class="photo-placeholder">PORTRAIT 03</div><button class="download-photo" aria-label="Download portrait 3" data-photo="Portrait-03.jpg">⇩</button></figure><figure class="photo-card photo-four"><div class="photo-placeholder">PORTRAIT 04</div><button class="download-photo" aria-label="Download portrait 4" data-photo="Portrait-04.jpg">⇩</button></figure></div>
-            <p class="demo-note">Preview gallery — replace these sample tiles with your delivered client photos.</p>
-          </section>
-          <aside class="panel payment-panel" id="payments"><h3><span>▣</span> Make a Payment</h3><p>Secure and easy payment options</p><div class="payment-methods" aria-label="Accepted payment methods"><span class="visa">VISA</span><span class="master">●●</span><span class="paypal">PayPal</span><span class="stripe">stripe</span></div><button class="gold-button pay-button" id="payButton">Proceed to Pay <span>➜</span></button><small class="secure"><span>▣</span> Your payment is 100% secure</small></aside>
-        </div>
-      </section>
-    </div>
-  </main>
-  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-camera">◎</span><span class="brand-copy"><strong>POWER ZONE</strong><small>STUDIO</small></span></a><p class="tagline">CAPTURE <i>•</i> CREATE <i>•</i> CHERISH</p><div class="socials"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="WhatsApp">◉</a><span></span><b>Follow Us</b></div></footer>
+<header class="topbar">
+<a class="brand" href="#home" aria-label="ZONE APP home"><span class="brand-camera">Z</span><span class="brand-copy"><strong>ZONE APP</strong><small>POWER ZONE STUDIO</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav class="top-nav" id="topNav" aria-label="Main navigation">
+<a class="active" href="#home" data-view="home">⌂ <span>Home</span></a><a href="#gallery" data-view="gallery">▧ <span>My Gallery</span></a><a href="#payments" data-view="payments">▣ <span>Payments</span></a><a href="#support" data-view="support">◉ <span>Support</span></a><a href="#account" data-view="account">♟ <span>Account</span></a>
+</nav><span class="top-status"><i></i> Client portal</span>
+</header>
+<main id="home">
+<section class="hero">
+<div class="hero-photo" role="img" aria-label="Photography portrait from the studio reference"></div>
+<div class="hero-content"><p class="script-welcome">Your moments,</p><h1>YOUR STORY. YOUR SPACE.</h1><h2>Welcome to ZONE APP</h2><p class="hero-description">View your photographs, track your orders and stay connected with Power Zone Studio — all in one place.</p><a class="gold-button explore" href="#gallery">Explore your gallery <span>➜</span></a></div>
+<div class="hero-benefits"><div><span class="benefit-icon">▧</span><p>Your photos<br>in one place</p></div><div><span class="benefit-icon">▣</span><p>Track your<br>orders</p></div><div><span class="benefit-icon">♧</span><p>Studio<br>support</p></div></div>
+</section>
+<div class="workspace">
+<aside class="sidebar"><div class="profile"><div class="avatar" aria-hidden="true">G</div><div><strong>Welcome!</strong><small>Client preview</small></div></div>
+<nav class="side-nav" aria-label="Client sections"><a class="selected" href="#home" data-view="home"><span>⌂</span> Dashboard</a><a href="#gallery" data-view="gallery"><span>▧</span> My Gallery</a><a href="#payments" data-view="payments"><span>▣</span> Payments</a><a href="#orders" data-view="orders"><span>▤</span> My Orders</a><a href="#support" data-view="support"><span>♧</span> Support</a><a href="#account" data-view="account"><span>⚙</span> My Account</a></nav>
+<div class="sidebar-note"><span>✦</span><strong>Power Zone Studio</strong><p>Capture · Create · Cherish</p></div></aside>
+<section class="dashboard" id="dashboard">
+<div class="section-intro"><div><p class="eyebrow">CLIENT OVERVIEW</p><h2>Your dashboard</h2><p class="muted">A simple place to manage your studio experience.</p></div><span class="preview-chip">Preview mode</span></div>
+<div class="stats-grid">
+<article class="stat-card"><span class="stat-icon">▧</span><div><small>Gallery photos</small><strong id="photoCount">4</strong></div></article>
+<article class="stat-card"><span class="stat-icon">⇩</span><div><small>Downloads</small><strong id="downloadCount">Available</strong></div></article>
+<article class="stat-card"><span class="stat-icon">▣</span><div><small>Payments</small><strong>Not connected</strong></div></article>
+<article class="stat-card"><span class="stat-icon">▤</span><div><small>Active orders</small><strong>Preview</strong></div></article>
 </div>
+<div class="content-grid">
+<section class="panel gallery-panel" id="gallery"><div class="panel-heading"><div><p class="eyebrow">YOUR COLLECTION</p><h3>Delivered photo previews</h3></div><a class="text-link" href="#gallery" data-view="gallery">View gallery →</a></div>
+<div class="gallery-tools"><label class="search-box"><span>⌕</span><input id="gallerySearch" type="search" placeholder="Search photos" aria-label="Search photos"></label><select id="gallerySort" aria-label="Sort gallery"><option value="default">Recently added</option><option value="name">Name A–Z</option></select></div>
+<div class="photo-grid" id="photoGrid">
+<figure class="photo-card" data-name="Portrait 01"><button class="photo-open" data-image="assets/gallery-1.jpg" data-title="Portrait 01" aria-label="View Portrait 01"><img src="assets/gallery-1.jpg" alt="Portrait preview 1" loading="lazy"></button><figcaption><span>Portrait 01</span><a href="assets/gallery-1.jpg" download="Zone-App-Portrait-01.jpg" aria-label="Download Portrait 01">⇩</a></figcaption></figure>
+<figure class="photo-card" data-name="Portrait 02"><button class="photo-open" data-image="assets/gallery-2.jpg" data-title="Portrait 02" aria-label="View Portrait 02"><img src="assets/gallery-2.jpg" alt="Portrait preview 2" loading="lazy"></button><figcaption><span>Portrait 02</span><a href="assets/gallery-2.jpg" download="Zone-App-Portrait-02.jpg" aria-label="Download Portrait 02">⇩</a></figcaption></figure>
+<figure class="photo-card" data-name="Portrait 03"><button class="photo-open" data-image="assets/gallery-3.jpg" data-title="Portrait 03" aria-label="View Portrait 03"><img src="assets/gallery-3.jpg" alt="Portrait preview 3" loading="lazy"></button><figcaption><span>Portrait 03</span><a href="assets/gallery-3.jpg" download="Zone-App-Portrait-03.jpg" aria-label="Download Portrait 03">⇩</a></figcaption></figure>
+<figure class="photo-card" data-name="Portrait 04"><button class="photo-open" data-image="assets/gallery-4.jpg" data-title="Portrait 04" aria-label="View Portrait 04"><img src="assets/gallery-4.jpg" alt="Portrait preview 4" loading="lazy"></button><figcaption><span>Portrait 04</span><a href="assets/gallery-4.jpg" download="Zone-App-Portrait-04.jpg" aria-label="Download Portrait 04">⇩</a></figcaption></figure>
+</div><p class="demo-note">These are reference preview images, not private client deliveries. Real client galleries will load from the secure backend.</p>
+</section>
+<aside class="panel payment-panel" id="payments"><p class="eyebrow">BILLING</p><h3>Payments & orders</h3><p class="muted">Your secure payment history and invoices will appear here once your client account is connected.</p><div class="payment-placeholder"><span>▣</span><strong>Payment service not connected</strong><small>No payment will be collected in preview mode.</small></div><button class="gold-button pay-button" id="payButton" disabled>Payments coming soon</button></aside>
+</div>
+<section class="panel info-panel" id="orders"><div><p class="eyebrow">YOUR STUDIO JOURNEY</p><h3>My orders</h3><p class="muted">Order tracking will appear here after you sign in to your client account.</p></div><span class="coming-label">Backend connection pending</span></section>
+<section class="panel info-panel" id="support"><div><p class="eyebrow">WE’RE HERE TO HELP</p><h3>Studio support</h3><p class="muted">Support requests and studio contact options will be available when the service is connected.</p></div><a class="text-link" href="mailto:">Contact details pending →</a></section>
+<section class="panel info-panel" id="account"><div><p class="eyebrow">YOUR PROFILE</p><h3>My account</h3><p class="muted">Sign-in, profile editing and account security will be enabled in the authentication stage.</p></div><span class="coming-label">Sign-in not connected</span></section>
+</section></div>
+</main>
+<footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-camera">Z</span><span class="brand-copy"><strong>ZONE APP</strong><small>POWER ZONE STUDIO</small></span></a><p class="tagline">CAPTURE <i>•</i> CREATE <i>•</i> CHERISH</p><div class="socials"><span>POWER ZONE STUDIO</span></div></footer>
+</div>
+<nav class="mobile-nav" aria-label="Mobile navigation"><a class="active" href="#home" data-view="home"><span>⌂</span><small>Home</small></a><a href="#gallery" data-view="gallery"><span>▧</span><small>Gallery</small></a><a href="#orders" data-view="orders"><span>▤</span><small>Orders</small></a><a href="#payments" data-view="payments"><span>▣</span><small>Payments</small></a><a href="#account" data-view="account"><span>♟</span><small>Account</small></a></nav>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button><img id="lightboxImage" alt=""><p id="lightboxTitle"></p></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="script.js"></script>
-</body>
-</html>
+<script src="script.js" defer></script>
+</body></html>

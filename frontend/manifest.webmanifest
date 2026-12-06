@@ -1,0 +1,1 @@
+{"name":"ZONE APP — Power Zone Studio","short_name":"ZONE APP","description":"Your photography client portal","start_url":"./","scope":"./","display":"standalone","background_color":"#090909","theme_color":"#090909","icons":[{"src":"assets/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

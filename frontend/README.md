@@ -1,31 +1,17 @@
-# Power Zone Studio — Client Portal Frontend
+# ZONE APP — Frontend
 
-This folder contains the first frontend prototype based on the supplied Power Zone Studio client dashboard reference.
+ZONE APP is the client-facing photography portal for Power Zone Studio.
 
-## Structure
-
-```
-frontend/
-├── index.html
-├── style.css
-├── script.js
-└── assets/
-    ├── hero-reference.jpg
-    ├── gallery-1.jpg
-    ├── gallery-2.jpg
-    ├── gallery-3.jpg
-    └── gallery-4.jpg
-```
+## Files
+- `index.html` — responsive client portal interface
+- `style.css` — desktop, Android and iOS responsive styling
+- `script.js` — navigation, gallery search/sort and photo lightbox
+- `manifest.webmanifest` — installable PWA metadata
+- `service-worker.js` — basic offline caching for the frontend shell
+- `assets/` — supplied reference image assets and app icon
 
 ## Run locally
+Serve this folder with a local HTTP server (for example, `python -m http.server 8000`) and open `http://localhost:8000`. Service workers and PWA installation require HTTPS or localhost.
 
-Open `index.html` in a browser. No build step is required.
-
-## Prototype status
-
-- Responsive HTML/CSS/JavaScript interface
-- Navigation and demo notifications
-- Gallery and payment UI are placeholders
-- Authentication, actual photo storage/downloads, payments, and server integration are not connected yet
-
-Replace the reference image crops with approved original studio photography before production use.
+## Current stage
+The frontend preview is responsive and installable as a PWA where supported. Gallery images are supplied design-reference assets, not authenticated client delivery files. Login, client-specific galleries, server storage, payments, order records and support submission require the backend/API integration stage. No real payments are collected in this preview.
