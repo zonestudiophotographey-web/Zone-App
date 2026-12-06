@@ -10,7 +10,28 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="app-shell">
+<section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
+  <div class="auth-brand"><span class="auth-mark">Z</span><span><strong>ZONE APP</strong><small>POWER ZONE STUDIO</small></span></div>
+  <div class="auth-layout">
+    <div class="auth-art"><div class="auth-art-copy"><p>YOUR MOMENTS. YOUR SPACE.</p><h1>Every memory,<br><em>beautifully kept.</em></h1><span>Welcome to your private client experience.</span></div></div>
+    <div class="auth-card">
+      <p class="auth-kicker">POWER ZONE STUDIO</p><h2 id="authTitle">Welcome back</h2><p class="auth-subtitle">Sign in to access your private studio dashboard.</p>
+      <form id="loginForm" novalidate>
+        <label class="auth-label" for="loginEmail">Email address</label>
+        <input class="auth-input" id="loginEmail" name="email" type="email" autocomplete="username" placeholder="you@example.com" required>
+        <div class="auth-password-row"><label class="auth-label" for="loginPassword">Password</label><button class="auth-text-button" type="button" id="forgotPassword">Forgot password?</button></div>
+        <div class="auth-password-wrap"><input class="auth-input" id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="8><button class="password-toggle" id="togglePassword" type="button" aria-label="Show password">Show</button></div>
+        <p class="auth-error" id="authError" role="alert" aria-live="polite"></p>
+        <button class="auth-submit" id="loginSubmit" type="submit">Sign in <span>→</span></button>
+      </form>
+      <p class="auth-footnote">Your account is private and protected. Only authorised clients can access their galleries and account information.</p>
+      <div class="auth-divider"><span>NEED ACCESS?</span></div>
+      <p class="auth-contact">Contact Power Zone Studio to receive your client login credentials.</p>
+    </div>
+  </div>
+  <footer class="auth-footer">© <span id="authYear"></span> POWER ZONE STUDIO <span>•</span> CAPTURE · CREATE · CHERISH</footer>
+</section>
+<div class="app-shell" id="clientApp" hidden>
 <header class="topbar">
 <a class="brand" href="#home" data-view="home" aria-label="ZONE APP home"><span class="brand-camera">Z</span><span class="brand-copy"><strong>ZONE APP</strong><small>POWER ZONE STUDIO</small></span></a>
 <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -55,7 +76,7 @@
 </main>
 <footer class="footer"><a class="brand footer-brand" href="#home" data-view="home"><span class="brand-camera">Z</span><span class="brand-copy"><strong>ZONE APP</strong><small>POWER ZONE STUDIO</small></span></a><p class="tagline">CAPTURE <i>•</i> CREATE <i>•</i> CHERISH</p><div class="socials"><span>POWER ZONE STUDIO</span></div></footer>
 </div>
-<nav class="mobile-nav" aria-label="Mobile navigation"><a class="active" href="#home" data-view="home"><span>⌂</span><small>Home</small></a><a href="#gallery" data-view="gallery"><span>▧</span><small>Gallery</small></a><a href="#payments" data-view="payments"><span>▣</span><small>Payments</small></a><a href="#support" data-view="support"><span>♧</span><small>Support</small></a><a href="#account" data-view="account"><span>♟</span><small>Account</small></a></nav>
+<nav class="mobile-nav" id="clientMobileNav" aria-label="Mobile navigation" hidden><a class="active" href="#home" data-view="home"><span>⌂</span><small>Home</small></a><a href="#gallery" data-view="gallery"><span>▧</span><small>Gallery</small></a><a href="#payments" data-view="payments"><span>▣</span><small>Payments</small></a><a href="#support" data-view="support"><span>♧</span><small>Support</small></a><a href="#account" data-view="account"><span>♟</span><small>Account</small></a></nav>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button><img id="lightboxImage" alt=""><p id="lightboxTitle"></p></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="script.js" defer></script>
