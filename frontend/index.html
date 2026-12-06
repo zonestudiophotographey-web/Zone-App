@@ -1,2 +1,56 @@
-<!doctype html>
-<html><head><meta charset="utf-8"><title>Power Zone Studio</title></head><body><h1>Power Zone Studio frontend upload</h1><p>Initial repository setup. Full frontend files are being added.</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Power Zone Studio | Client Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Power Zone Studio home"><span class="brand-camera">◎</span><span class="brand-copy"><strong>POWER ZONE</strong><small>STUDIO</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="top-nav" id="topNav">
+      <a class="active" href="#home"><span>⌂</span> Home</a><a href="#gallery"><span>▧</span> My Gallery</a><a href="#payments"><span>▣</span> Payments</a><a href="#support"><span>◉</span> Support</a><a href="#account"><span>♟</span> Account</a><button class="logout" id="logoutBtn"><span>⇥</span> Logout</button>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-photo" role="img" aria-label="Photography studio portrait session"></div>
+      <div class="hero-content"><p class="script-welcome">Welcome to</p><h1>POWER ZONE STUDIO</h1><h2>Your Memories. Our Priority.</h2><p class="hero-description">Access your photos, make payments, and download<br class="desktop-only"> your delivered work — all in one place.</p><a class="gold-button explore" href="#gallery">Explore Your Gallery <span>➜</span></a></div>
+      <div class="hero-benefits"><div><span class="benefit-icon">▧</span><p>Download<br>Your Photos</p></div><div><span class="benefit-icon">▣</span><p>Make<br>Payments</p></div><div><span class="benefit-icon">♧</span><p>Get Support<br>Anytime</p></div></div>
+    </section>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="profile"><div class="avatar">S</div><div><strong>Hello, Sarah!</strong><small>Client ID: PZS2026117</small></div></div>
+        <nav class="side-nav" aria-label="Client navigation"><a class="selected" href="#dashboard"><span>⌂</span> Dashboard</a><a href="#gallery"><span>▧</span> My Gallery</a><a href="#payments"><span>▣</span> Make Payment</a><a href="#orders"><span>🛒</span> My Orders</a><a href="#support"><span>♧</span> Support</a><a href="#account"><span>⚙</span> Settings</a></nav>
+        <div class="thank-you"><span>♛</span><strong>Thank you for choosing<br>Power Zone Studio!</strong><em>Together, we create timeless<br>memories.</em></div>
+      </aside>
+      <section class="dashboard" id="dashboard">
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon">▧</span><div><small>Your Gallery<br>Ready</small><strong>250 Photos</strong></div></article>
+          <article class="stat-card"><span class="stat-icon">⇩</span><div><small>Downloads<br>Available</small><strong>250 Files</strong></div></article>
+          <article class="stat-card"><span class="stat-icon">▣</span><div><small>Total Payments</small><strong>$120.00</strong></div></article>
+          <article class="stat-card"><span class="stat-icon">🛒</span><div><small>Orders</small><strong>1 Package</strong></div></article>
+        </div>
+        <div class="content-grid">
+          <section class="panel gallery-panel" id="gallery"><div class="panel-heading"><h3><span>▧</span> Your Delivered Photos</h3><button class="gold-button download-all" id="downloadAll">Download All <span>⇩</span></button></div>
+            <div class="photo-grid"><figure class="photo-card photo-one"><div class="photo-placeholder">PORTRAIT 01</div><button class="download-photo" aria-label="Download portrait 1" data-photo="Portrait-01.jpg">⇩</button></figure><figure class="photo-card photo-two"><div class="photo-placeholder">PORTRAIT 02</div><button class="download-photo" aria-label="Download portrait 2" data-photo="Portrait-02.jpg">⇩</button></figure><figure class="photo-card photo-three"><div class="photo-placeholder">PORTRAIT 03</div><button class="download-photo" aria-label="Download portrait 3" data-photo="Portrait-03.jpg">⇩</button></figure><figure class="photo-card photo-four"><div class="photo-placeholder">PORTRAIT 04</div><button class="download-photo" aria-label="Download portrait 4" data-photo="Portrait-04.jpg">⇩</button></figure></div>
+            <p class="demo-note">Preview gallery — replace these sample tiles with your delivered client photos.</p>
+          </section>
+          <aside class="panel payment-panel" id="payments"><h3><span>▣</span> Make a Payment</h3><p>Secure and easy payment options</p><div class="payment-methods" aria-label="Accepted payment methods"><span class="visa">VISA</span><span class="master">●●</span><span class="paypal">PayPal</span><span class="stripe">stripe</span></div><button class="gold-button pay-button" id="payButton">Proceed to Pay <span>➜</span></button><small class="secure"><span>▣</span> Your payment is 100% secure</small></aside>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-camera">◎</span><span class="brand-copy"><strong>POWER ZONE</strong><small>STUDIO</small></span></a><p class="tagline">CAPTURE <i>•</i> CREATE <i>•</i> CHERISH</p><div class="socials"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="WhatsApp">◉</a><span></span><b>Follow Us</b></div></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
