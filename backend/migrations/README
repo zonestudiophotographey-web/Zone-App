@@ -1,0 +1,9 @@
+ZONE APP database migrations
+
+Apply migrations from the backend directory:
+    alembic upgrade head
+
+Create a new migration after model changes:
+    alembic revision --autogenerate -m "describe change"
+
+Never edit an already-applied production migration. Add a new migration instead.
